@@ -1,0 +1,18 @@
+# Build output
+target/
+
+# Local settings (contain credentials) - see smppsender.example.cfg
+smppsender.cfg
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+out/
+
+# OS
+.DS_Store
